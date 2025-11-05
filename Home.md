@@ -15,5 +15,21 @@ This repository documents my journey of mastering:
 - *Data Structures Using C++ (D.S. Malik)*
 - *Introduction to Algorithms (CLRS)*
 
-🔗 [Study Roadmap](Study-Roadmap)
+🔗 
+## Sections
+
+- [Study Roadmap](Study-Roadmap)
+- [C++ Basics](C++-Basics)
+- [Java Basics](Java-Basics)
+- [OOP with Java How to Program](OOP-with-Java-How-to-Program)
+- [OOP with Head First Java](OOP-with-Head-First-Java)
+- [OOP and Design (Head First OOD&A)](OOP-and-Design-Head-First-OOD&A)
+- [Data Structures Using C++ (D.S. Malik)](Data-Structures-Using-C++)
+- [Algorithms (Introduction to Algorithms, CLRS)](Algorithms-Introduction-to-Algorithms-CLRS)
+- [Problem Solving Practice](Problem-Solving-Practice)
+- [C++ Games](C++-Games)
+- [Scripts and Templates](Scripts-and-Templates)
+- [Backend Technology: Spring Boot](Backend-Technology-Spring-Boot)
+- [Reflection and Notes](Reflection-and-Notes)
+
 
